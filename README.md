@@ -1,7 +1,7 @@
 # We Could Remember This
 Speculative Monument Design from a New York Yet To Be 
 
-## Created by Jade Sanchez-Ventura and Yonni Hirner
+### Created by Jade Sanchez-Ventura and Yonni Hirner
 
 “We Could Remember This: Speculative Monument Design From a New York Yet to Be” engages with social questions by imagining a future New York City in which its major tourist destinations are public monuments embodying values of a more egalitarian and liberatory society than the one New Yorkers now experience. The project components include a website, 3-D printed monument prototypes, a GitHub repository for preserving, sharing and extending our work, and a “Tour the Future” Viewfinder. We are sharing our code and files here as a direct means of extending an invitation for public engagement through adaptation and to create new possibilities for working with multifaceted cultural heritages. We think that the explicit act of designing, adapting, and printing monuments that do not yet exist creates a new relationship to the concept and practice of monument making, as well as a means to examine how cultural memory is shaped and, at times, codified by monuments. 
 
