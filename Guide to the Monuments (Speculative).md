@@ -20,3 +20,7 @@ And a friendly reminder, for those of you touring these sites form afar, you can
 And if you'd like a more vintage souvenir, grab a postcard file  here  and print away! 
 
 We hope you enjoy your "visit" in whatever form it takes. 
+
+## Mamdani is a Verb
+
+(note: paste in content once sources and exact numbers are added) 
