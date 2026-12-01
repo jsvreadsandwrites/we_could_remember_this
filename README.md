@@ -22,7 +22,8 @@ We designed and executed this project with the ambition of engaging digital tool
 
 [postcard_Processing.jpg](postcard_Processing.jpg): Print your own "Processing" postcard!
 
-[Guide to the Monuments_Speculative.md](Guide to the Monuments_Speculative.md
+[monuments_guide_speculative.md](monuments_guide_speculative.md): Speculative tourism office of the future text from the initial StoryMap. 
+
 Render files: Stylized images of our monuments throughout Manhattan. Each monument has multiple renders, ie: "Render_mamdani...".
 
 Inspo files: Images of statues and sites that inspired each Monument. Each monument has three "inspo" images, ie: "Inspo_mamdani...". 
