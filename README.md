@@ -12,3 +12,18 @@ For each, we designed an inspiration storyboard. From there, we used Rhino to cr
 “We Could Remember This” relies on the creative potential of digital tools to unlock speculative theorizing and world making. Indeed, we posit that the tools and methods of the digital humanities are uniquely useful for physicalizing and visualizing acts of “critical fabulation” as defined by Saidiya Hartman. This project also take inspiration from “Envisioning Seneca Village,” the ongoing and collaborative creation of a 3-D, immersive map of the independent, African-American community of Seneca Village which was destroyed in order to create a recreational space for wealthy New Yorkers (otherwise known as Central Park), and from “Before Yesterday We Could Fly: An Afrofuturist Period Room” at the Metropolitan Museum of Art. Finally, our approach was informed by Wangechi Mutu’s argument that creativity is vital to visioning the histories of people whose accurate histories have been systematically erased. These project references each utilize creative, generative approaches to engage with circumstances of oppression and imagine alternatives. 
 
 We designed and executed this project with the ambition of engaging digital tools to reimagine our relationships to our cultural heritage as manifested in the monuments that surround us. The digital methods and tools here were key to realizing our speculative vision, and the digital also provides the means by which to share and disseminate this project so that other thinkers and creators can do the same in their own communities.
+
+## Files List
+[postcard_Mamdani_is_a_Verb.png](postcard_Mamdani_is_a_Verb.png): Print your own "Mamdani is a Verb" postcard!
+
+[postcard_Ask_Why_Ask_Who.png](postcard_Ask_Why_Ask_Who.png): Print your own "Ask Why Ask Who" postcard!
+
+[postcard_Breathe_Amphitheater.jpg](postcard_Breathe_Amphitheater.jpg): Print your own "Breathe Amphitheater" postcard!
+
+[postcard_Processing.jpg](postcard_Processing.jpg): Print your own "Processing" postcard!
+
+[Guide to the Monuments (Speculative).md](Guide to the Monuments (Speculative).md): 
+Render files: Stylized images of our monuments throughout Manhattan. Each monument has multiple renders, ie: "Render_mamdani...".
+
+Inspo files: Images of statues and sites that inspired each Monument. Each monument has three "inspo" images, ie: "Inspo_mamdani...". 
+
