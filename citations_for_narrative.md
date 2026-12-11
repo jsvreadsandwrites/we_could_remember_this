@@ -1,4 +1,4 @@
-"Mamdani is a Verb"
+## "Mamdani is a Verb"
 
 16 People found dead outdoors amid extreme cold, Mamdani says. (2026).
      Ny1.Com. https://ny1.com/nyc/all-boroughs/news/2026/02/02/16-people-found-dead-outdoors-
@@ -54,7 +54,7 @@ Ratliff, L. (2026, June 26). Mayor Mamdani froze rent-stabilized rents in NYC fo
 Yan, M. (2026, November 4). The blue tsunami. The New York Times.
      https://www.nytimes.com/2026/11/04/briefing/the-blue-tsunami.html
 
-"Ask Why Ask Who"
+## "Ask Why Ask Who"
 
 eam376. (2019, March 29). #8: NAFTA’s role in the rise of immigration – immigration. Psu.Edu.  	https:/
      sites.psu.edu/eamcivic/2019/03/29/8-naftas-role-in-the-rise-of-immigration/
@@ -87,7 +87,7 @@ Undocumented workers in high-growth U.S. occupations. (2025, August 28). The Cen
      Studies of New York (CMS). https://cmsny.org/publications/undocumented-workers-in-high-growth- 
      occupations-and-industries/
 
-"The Breathe Amphitheater"
+## "The Breathe Amphitheater"
 
 Amnesty International. (2020, June 30). “I can’t breathe”: The refrain that reignited a movement.  	
      www.Amnesty.Org.https://www.amnesty.org/en/latest/news/2020/06/i-cant-breathe-refrain-reignited- 
@@ -122,7 +122,7 @@ Rice, S., Morrison, T., Berkowitz, B., Naudziunas, J., & Ghebremedhin, S. (2020,
 Vox. (2021, June 7). How radical gardeners took back New York City [Video]. YouTube. 
      https://www.youtube.com/watch?v=_g2CaF12xxw
 
-"Processing"
+## "Processing"
 
 Gerling, B. (2026). The Time of the Snail: Castoriadis, Zapatista Autonomy and the Radical Imaginary Today. 
      Theory, Culture & Society, 43(7-8), 77-93. https://doi.org/10.1177/02632764251411854
